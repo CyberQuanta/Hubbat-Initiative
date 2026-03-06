@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Hubbat Initiative Foundation</title>
+    <style>
+        /* Shared Background Animation */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            color: #333;
+            min-height: 100vh;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 10%;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo { font-size: 1.5rem; font-weight: bold; color: white; }
+        nav ul { list-style: none; display: flex; margin: 0; }
+        nav ul li { margin-left: 25px; }
+        nav ul li a { text-decoration: none; color: white; font-weight: 500; }
+
+        /* Services Grid */
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .section-title {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px 20px;
+            border-radius: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .service-card h3 {
+            color: #e73c7e;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            line-height: 1.6;
+            color: #666;
+        }
+
+        .btn-sm {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #23a6d5;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Hubbat Initiative</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Programs</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1 class="section-title">What We Do</h1>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="icon">🪡</span>
+                <h3>Professional Tailoring</h3>
+                <p>We train women in the art of garment construction, from pattern drafting to high-fashion finishing, enabling them to start their own fashion labels.</p>
+                <a href="contact.html" class="btn-sm">Enroll Now</a>
+            </div>
+
+            <div class="service-card">
+                <span class="icon">👜</span>
+                <h3>Leather & Bag Making</h3>
+                <p>Learn to craft luxury handbags, backpacks, and accessories using locally sourced materials and modern design techniques.</p>
+                <a href="contact.html" class="btn-sm">Enroll Now</a>
+            </div>
+
+            <div class="service-card">
+                <span class="icon">📈</span>
+                <h3>Business Mentorship</h3>
+                <p>Beyond hand-works, we teach financial literacy, marketing, and how to scale a small craft business into a sustainable brand.</p>
+                <a href="contact.html" class="btn-sm">Learn More</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
